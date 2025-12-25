@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1b53fe7e-8ac3-40fc-9e0f-e6c356a43d49",
+    "name": "Pritam Pandit",
+    "email": "padit372@gmail.com",
+    "phone": "8670328717",
+    "subject": "dfsafasf",
+    "message": "wfwfwf",
+    "attachments": [],
+    "userId": "user_6e48c6be-57a4-477f-98e6-eeb2527da9e8",
+    "read": true,
+    "replied": true,
+    "createdAt": "2025-12-25T09:06:24.658Z",
+    "readAt": "2025-12-25T09:25:44.089Z",
+    "replies": [
+      {
+        "id": "f2f5bfdd-4819-4380-b59b-c43079b0bae2",
+        "text": "wqq",
+        "adminId": "admin",
+        "createdAt": "2025-12-25T09:16:47.106Z"
+      },
+      {
+        "id": "86785337-7bc4-490c-9e07-b4934e5f3d42",
+        "text": "ok",
+        "attachments": [],
+        "userId": "user_6e48c6be-57a4-477f-98e6-eeb2527da9e8",
+        "userName": "Pritam Pandit",
+        "isUserReply": true,
+        "createdAt": "2025-12-25T09:25:11.240Z"
+      }
+    ],
+    "repliedAt": "2025-12-25T09:16:47.106Z",
+    "status": "solved",
+    "statusUpdatedAt": "2025-12-25T09:25:50.229Z",
+    "userRepliedAt": "2025-12-25T09:25:11.240Z"
+  }
+]

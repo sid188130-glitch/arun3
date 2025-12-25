@@ -1,0 +1,45 @@
+{
+  "user_2a284f40-0d25-4bd2-bb9c-c8a2c978a6f8": [
+    {
+      "id": "prod-35adae3a",
+      "name": "abc",
+      "price": 3333,
+      "image": "/uploads/products/1766412667588_5xglwp.png",
+      "thumbImage": "/uploads/products/1766412667588_5xglwp.png",
+      "color": "ALL",
+      "size": "ALL",
+      "selectedSize": "M",
+      "selectedColor": "ALL",
+      "quantity": 1,
+      "addedAt": "2025-12-24T13:01:57.615Z"
+    },
+    {
+      "id": "abc_1766579184750",
+      "name": "Product",
+      "price": 999,
+      "image": "https://via.placeholder.com/200x200?text=Product",
+      "thumbImage": "https://via.placeholder.com/200x200?text=Product",
+      "color": "",
+      "size": "M",
+      "selectedSize": "M",
+      "selectedColor": "",
+      "quantity": 1,
+      "addedAt": "2025-12-24T13:01:57.629Z"
+    }
+  ],
+  "user_6e48c6be-57a4-477f-98e6-eeb2527da9e8": [
+    {
+      "id": "prod-35adae3a",
+      "name": "abc",
+      "price": 3333,
+      "image": "/uploads/products/1766412667588_5xglwp.png",
+      "thumbImage": "/uploads/products/1766412667588_5xglwp.png",
+      "color": "ALL",
+      "size": "ALL",
+      "selectedSize": "S",
+      "selectedColor": "#0b85c9",
+      "quantity": 1,
+      "addedAt": "2025-12-25T08:46:39.743Z"
+    }
+  ]
+}

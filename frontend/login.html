@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - BLACKONN | Access Your Account</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Login to your BLACKONN account. Access your orders, wishlist, and exclusive deals. New customer? Create an account today.">
+    <meta name="keywords" content="BLACKONN login, customer account, sign in, access orders">
+    <meta name="robots" content="noindex, nofollow">
+    
+    <style>
+        html { background: #eef3f8; }
+        body { background: #eef3f8; }
+        .nav {
+            background: #eef3f8 !important;
+        }
+        .cart-count {
+            display: none !important;
+        }
+        .cart-count.show {
+            display: flex !important;
+        }
+        .logo img {
+            width: 175px;
+            height: 50px;
+            margin-bottom: 15px;
+        }
+    </style>
+    <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <style>
+        .login-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 20px 40px;
+        }
+
+        .login-box {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            padding: 50px 40px;
+            width: 100%;
+            max-width: 450px;
+        }
+
+        .login-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .login-header h1 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        .login-header p {
+            color: #666;
+            font-size: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: #000;
+            box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .form-group input:invalid:not(:placeholder-shown) {
+            border-color: #ff4444;
+            box-shadow: 0 0 0 3px rgba(255, 68, 68, 0.1);
+        }
+
+        .form-group.error input {
+            border-color: #ff4444 !important;
+            box-shadow: 0 0 0 3px rgba(255, 68, 68, 0.1) !important;
+        }
+
+        .error-message {
+            display: none;
+            color: #ff4444;
+            font-size: 0.8rem;
+            margin-top: 5px;
+            font-weight: 500;
+        }
+
+        .form-group.error .error-message {
+            display: block;
+        }
+
+        .password-toggle {
+            position: relative;
+        }
+
+        .password-toggle input {
+            padding-right: 50px;
+        }
+
+        .password-toggle-btn {
+            position: absolute;
+            right: 12px;
+            top: 33px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: #666;
+            font-size: 20px;
+            padding: 5px;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: color 0.3s ease;
+        }
+
+        .password-toggle-btn:hover {
+            color: #000;
+        }
+
+        .forgot-password {
+            text-align: right;
+            margin-bottom: 25px;
+        }
+
+        .forgot-password a {
+            color: #666;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .forgot-password a:hover {
+            color: #000;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 15px;
+            background: #000;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .login-btn:hover {
+            background: #333;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .divider {
+            text-align: center;
+            margin: 30px 0;
+            position: relative;
+        }
+
+        .divider::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            width: 100%;
+            height: 1px;
+            background: #ddd;
+        }
+
+        .divider span {
+            background: #fff;
+            padding: 0 15px;
+            position: relative;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .signup-link {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .signup-link p {
+            color: #666;
+            font-size: 15px;
+        }
+
+        .signup-link a {
+            color: #000;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .signup-link a:hover {
+            color: #666;
+        }
+
+        .back-home {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .back-home a {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            color: #666;
+            text-decoration: none;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        .back-home a:hover {
+            color: #000;
+            transform: translateX(-5px);
+        }
+
+        /* Social Login Buttons */
+        .social-login {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+
+        .social-btn {
+            width: 100%;
+            padding: 14px 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: #fff;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            font-size: 15px;
+            font-weight: 500;
+            color: #333;
+            transition: all 0.3s ease;
+        }
+
+        .social-btn:hover {
+            border-color: #bbb;
+            background: #f8f8f8;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .social-btn:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .social-btn .social-icon {
+            flex-shrink: 0;
+        }
+
+        .google-btn:hover {
+            border-color: #4285F4;
+        }
+
+        .facebook-btn:hover {
+            border-color: #1877F2;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Premium Glass Hamburger Navbar -->
+    <header class="nav">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/img/BLACKONN 004_page-0001.png" alt="BLACKONN Logo" title="BLACKONN">
+                </a>
+            </div>
+
+            <div class="nav-right">
+                <div class="nav-icons">
+                    <a href="login.html" class="nav-icon login-icon" id="loginIcon" title="Login">
+                        <i class="ri-user-line"></i>
+                    </a>
+                    <a href="profile.html" class="nav-user" id="navUser" style="display: none;">
+                        <i class="ri-user-line" id="navUserIcon"></i>
+                        <span class="user-name" id="navUserName"></span>
+                    </a>
+                    <a href="cart.html" class="nav-icon cart-icon" id="cartIcon" title="Shopping Cart">
+                        <i class="ri-shopping-cart-line"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </div>
+                <button class="hamburger" id="menuBtn" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Fullscreen Menu -->
+    <div class="fullscreen-menu" id="fullMenu">
+        <button class="close-menu" id="closeMenu">×</button>
+        <ul>
+            <li><a href="index.html#shop" title="Shop"><i class="ri-shopping-bag-line"></i></a></li>
+            <li><a href="index.html#about" title="About"><i class="ri-information-line"></i></a></li>
+            <li><a href="index.html#contact" title="Contact"><i class="ri-mail-line"></i></a></li>
+            <li><a href="cart.html" title="Cart"><i class="ri-shopping-cart-line"></i></a></li>
+            <li id="menuLoginItem"><a href="login.html" title="Login"><i class="ri-user-line"></i></a></li>
+        </ul>
+    </div>
+
+    <script>
+        // Menu Toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const fullMenu = document.getElementById('fullMenu');
+        const closeMenu = document.getElementById('closeMenu');
+
+        menuBtn.addEventListener('click', () => {
+            fullMenu.style.display = 'flex';
+            fullMenu.classList.remove('closing');
+            fullMenu.classList.add('open');
+            menuBtn.classList.add('open');
+        });
+
+        closeMenu.addEventListener('click', () => {
+            fullMenu.classList.remove('open');
+            fullMenu.classList.add('closing');
+            menuBtn.classList.remove('open');
+            setTimeout(() => {
+                fullMenu.style.display = 'none';
+            }, 500);
+        });
+
+        const menuLinks = document.querySelectorAll('.fullscreen-menu a');
+        menuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                fullMenu.classList.remove('open');
+                fullMenu.classList.add('closing');
+                menuBtn.classList.remove('open');
+                setTimeout(() => {
+                    fullMenu.style.display = 'none';
+                }, 500);
+            });
+        });
+
+        // Hide login icon in menu if user is logged in (check token)
+        async function updateMenuLoginIcon() {
+            const menuLoginItem = document.getElementById('menuLoginItem');
+            if (window.blackonnAuth && window.blackonnAuth.hasToken() && menuLoginItem) {
+                menuLoginItem.style.display = 'none';
+            }
+        }
+        updateMenuLoginIcon();
+
+        // Update cart count from API
+        async function updateCartCount() {
+            const cartCount = document.getElementById('cartCount');
+            try {
+                const cartData = await API.cart.get();
+                const cart = cartData.cart || [];
+                const totalQuantity = cart.reduce((sum, item) => sum + item.quantity, 0);
+                if (cartCount) {
+                    cartCount.textContent = totalQuantity;
+                    if (totalQuantity > 0) {
+                        cartCount.classList.add('show');
+                    } else {
+                        cartCount.classList.remove('show');
+                    }
+                }
+            } catch (error) {
+                console.error('Failed to update cart count:', error);
+                if (cartCount) {
+                    cartCount.textContent = '0';
+                    cartCount.classList.remove('show');
+                }
+            }
+        }
+
+        // Check if user is logged in and redirect (API-based)
+        async function checkUserLogin() {
+            // Quick check for token first
+            if (!window.blackonnAuth || !window.blackonnAuth.hasToken()) {
+                return; // No token, stay on login page
+            }
+            
+            // Verify with server
+            try {
+                const auth = await window.blackonnAuth.isAuthenticated();
+                if (auth.authenticated) {
+                    if (auth.role === 'admin') {
+                        window.location.href = 'admin.html';
+                    } else {
+                        window.location.href = 'profile.html';
+                    }
+                }
+            } catch (error) {
+                console.error('Auth check failed:', error);
+            }
+        }
+        
+        checkUserLogin();
+
+        updateCartCount();
+    </script>
+
+    <main class="login-container">
+        <div class="login-box">
+            <div class="login-header">
+                <h1>Welcome Back</h1>
+                <p>Login to your BLACKONN account</p>
+            </div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <span class="error-message">Please enter a valid email</span>
+                </div>
+
+                <div class="form-group password-toggle">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    <button type="button" class="password-toggle-btn" id="togglePassword" title="Toggle password visibility">
+                        <i class="ri-eye-line" id="eyeIcon"></i>
+                    </button>
+                    <span class="error-message">Password is required</span>
+                </div>
+
+                <div class="forgot-password">
+                    <a href="forgot-password.html">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="login-btn">Login</button>
+            </form>
+
+            <div class="divider">
+                <span>OR</span>
+            </div>
+
+            <!-- Social Login Buttons -->
+            <div class="social-login">
+                <button type="button" class="social-btn google-btn" id="googleLoginBtn">
+                    <svg class="social-icon" viewBox="0 0 24 24" width="20" height="20">
+                        <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                        <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                        <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+                        <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+                    </svg>
+                    <span>Continue with Google</span>
+                </button>
+                <button type="button" class="social-btn facebook-btn" id="facebookLoginBtn">
+                    <svg class="social-icon" viewBox="0 0 24 24" width="20" height="20">
+                        <path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                    </svg>
+                    <span>Continue with Facebook</span>
+                </button>
+            </div>
+
+            <div class="signup-link">
+                <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+            </div>
+
+            <div class="back-home">
+                <a href="index.html"><i class="ri-arrow-left-line"></i> Back to Home</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- OAuth SDKs disabled for now -->
+
+    <!-- API Client for Full-Stack Mode -->
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/security.js"></script>
+    <script src="assets/js/oauth-config.js"></script>
+    <script>
+        // Check if user is already logged in (async - API based)
+        (async function() {
+            if (window.blackonnAuth && window.blackonnAuth.hasToken()) {
+                try {
+                    const user = await window.blackonnAuth.getCurrentUser();
+                    if (user) {
+                        // Redirect based on user role
+                        if (user.role === 'admin') {
+                            window.location.href = 'admin.html';
+                        } else {
+                            window.location.href = 'profile.html';
+                        }
+                        return;
+                    }
+                } catch (e) {
+                    // Token invalid, continue to login page
+                }
+            }
+        })();
+
+        // Password toggle
+        const togglePassword = document.getElementById('togglePassword');
+        const passwordInput = document.getElementById('password');
+        const eyeIcon = document.getElementById('eyeIcon');
+
+        togglePassword.addEventListener('click', () => {
+            const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+            passwordInput.setAttribute('type', type);
+            eyeIcon.classList.toggle('ri-eye-line');
+            eyeIcon.classList.toggle('ri-eye-off-line');
+        });
+
+        // Form validation
+        const loginForm = document.getElementById('loginForm');
+        const emailInput = document.getElementById('email');
+
+        // Enhanced login with auth.js integration
+        loginForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            // Clear previous errors
+            document.querySelectorAll('.form-group').forEach(group => {
+                group.classList.remove('error');
+            });
+            document.querySelectorAll('.login-error-message').forEach(msg => msg.remove());
+
+            let isValid = true;
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailInput.value.trim() || !emailRegex.test(emailInput.value)) {
+                emailInput.closest('.form-group').classList.add('error');
+                isValid = false;
+            }
+            // Password validation
+            if (!passwordInput.value.trim()) {
+                passwordInput.closest('.form-group').classList.add('error');
+                isValid = false;
+            }
+
+            if (isValid) {
+                const emailValue = emailInput.value.trim().toLowerCase();
+                const passwordValue = passwordInput.value;
+
+                // Show loading state
+                const submitBtn = loginForm.querySelector('button[type="submit"]');
+                const originalText = submitBtn.textContent;
+                submitBtn.textContent = 'Signing in...';
+                submitBtn.disabled = true;
+
+                try {
+                    const result = await window.blackonnAuth.login(emailValue, passwordValue);
+
+                    if (result.success) {
+                        // Check for redirect parameter
+                        const urlParams = new URLSearchParams(window.location.search);
+                        const redirectTo = urlParams.get('redirect');
+                        
+                        if (redirectTo) {
+                            window.location.href = decodeURIComponent(redirectTo);
+                        } else if (result.role === 'admin') {
+                            window.location.href = 'admin.html';
+                        } else {
+                            window.location.href = 'profile.html';
+                        }
+                    } else {
+                        showLoginError(result.error || 'Login failed. Please try again.');
+
+                        // Add error class to appropriate field
+                        if (result.error && (result.error.includes('not found') || result.error.includes('Account'))) {
+                            emailInput.closest('.form-group').classList.add('error');
+                        } else {
+                            passwordInput.closest('.form-group').classList.add('error');
+                        }
+                    }
+                } catch (error) {
+                    console.error('Login error:', error);
+                    showLoginError('An error occurred. Please try again.');
+                } finally {
+                    submitBtn.textContent = originalText;
+                    submitBtn.disabled = false;
+                }
+            }
+        });
+        
+        // Helper functions
+        function showLoginError(message) {
+            let errorMsg = document.querySelector('.login-error-message');
+            if (!errorMsg) {
+                errorMsg = document.createElement('div');
+                errorMsg.className = 'login-error-message';
+                errorMsg.style.color = '#d02626';
+                errorMsg.style.marginTop = '12px';
+                errorMsg.style.textAlign = 'center';
+                loginForm.appendChild(errorMsg);
+            }
+            errorMsg.textContent = message;
+        }
+
+        // Wait for OAuth config to load, then setup buttons
+        window.addEventListener('oauth-config-loaded', function() {
+            const googleBtn = document.getElementById('googleLoginBtn');
+            const facebookBtn = document.getElementById('facebookLoginBtn');
+            const socialLoginDiv = document.querySelector('.social-login');
+            
+            // Hide buttons if OAuth not configured
+            if (!window.GOOGLE_OAUTH_ENABLED && googleBtn) {
+                googleBtn.style.display = 'none';
+            }
+            if (!window.FACEBOOK_OAUTH_ENABLED && facebookBtn) {
+                facebookBtn.style.display = 'none';
+            }
+            
+            // Hide entire social login section if neither is configured
+            if (!window.GOOGLE_OAUTH_ENABLED && !window.FACEBOOK_OAUTH_ENABLED && socialLoginDiv) {
+                socialLoginDiv.style.display = 'none';
+                // Also hide the divider
+                const divider = document.querySelector('.divider');
+                if (divider) divider.style.display = 'none';
+            }
+            
+            // Initialize Google if enabled
+            if (window.GOOGLE_OAUTH_ENABLED) {
+                initGoogleAuth();
+            }
+            
+            // Initialize Facebook if enabled
+            if (window.FACEBOOK_OAUTH_ENABLED) {
+                initFacebookAuth();
+            }
+        });
+
+        // Initialize Google OAuth
+        function initGoogleAuth() {
+            if (!window.GOOGLE_OAUTH_ENABLED || !window.GOOGLE_CLIENT_ID) return;
+            
+            if (typeof google === 'undefined' || !google.accounts) {
+                // Google SDK not loaded yet, retry after a short delay
+                setTimeout(initGoogleAuth, 500);
+                return;
+            }
+
+            google.accounts.id.initialize({
+                client_id: window.GOOGLE_CLIENT_ID,
+                callback: handleGoogleResponse,
+                auto_select: false
+            });
+        }
+
+        async function handleGoogleResponse(response) {
+            const googleBtn = document.getElementById('googleLoginBtn');
+            const originalText = googleBtn.innerHTML;
+            googleBtn.innerHTML = '<span>Signing in...</span>';
+            googleBtn.disabled = true;
+
+            try {
+                const result = await window.blackonnAuth.googleLogin(response.credential);
+                if (result.success) {
+                    const urlParams = new URLSearchParams(window.location.search);
+                    const redirectTo = urlParams.get('redirect');
+                    if (redirectTo) {
+                        window.location.href = decodeURIComponent(redirectTo);
+                    } else if (result.role === 'admin') {
+                        window.location.href = 'admin.html';
+                    } else {
+                        window.location.href = 'profile.html';
+                    }
+                } else {
+                    showLoginError(result.error || 'Google login failed');
+                }
+            } catch (error) {
+                console.error('Google login error:', error);
+                showLoginError('Google login failed. Please try again.');
+            } finally {
+                googleBtn.innerHTML = originalText;
+                googleBtn.disabled = false;
+            }
+        }
+
+        // Google login button click
+        document.getElementById('googleLoginBtn').addEventListener('click', () => {
+            if (!window.GOOGLE_OAUTH_ENABLED) {
+                showLoginError('Google login is not configured. Please contact support.');
+                return;
+            }
+            
+            if (typeof google !== 'undefined' && google.accounts) {
+                google.accounts.id.prompt((notification) => {
+                    if (notification.isNotDisplayed() || notification.isSkippedMoment()) {
+                        // Fallback to popup
+                        google.accounts.oauth2.initCodeClient({
+                            client_id: window.GOOGLE_CLIENT_ID,
+                            scope: 'email profile',
+                            ux_mode: 'popup',
+                            callback: async (response) => {
+                                if (response.code) {
+                                    const result = await window.blackonnAuth.googleLoginWithCode(response.code);
+                                    if (result.success) {
+                                        window.location.href = result.role === 'admin' ? 'admin.html' : 'profile.html';
+                                    } else {
+                                        showLoginError(result.error || 'Google login failed');
+                                    }
+                                }
+                            }
+                        }).requestCode();
+                    }
+                });
+            } else {
+                showLoginError('Google login is not available. Please try again later.');
+            }
+        });
+
+        // Initialize Facebook SDK
+        function initFacebookAuth() {
+            if (!window.FACEBOOK_OAUTH_ENABLED || !window.FACEBOOK_APP_ID) return;
+            
+            window.fbAsyncInit = function() {
+                FB.init({
+                    appId: window.FACEBOOK_APP_ID,
+                    cookie: true,
+                    xfbml: true,
+                    version: 'v18.0'
+                });
+            };
+        }
+
+        // Facebook login button click
+        document.getElementById('facebookLoginBtn').addEventListener('click', async () => {
+            if (!window.FACEBOOK_OAUTH_ENABLED) {
+                showLoginError('Facebook login is not configured. Please contact support.');
+                return;
+            }
+            
+            if (typeof FB === 'undefined') {
+                showLoginError('Facebook login is not available. Please try again later.');
+                return;
+            }
+
+            const fbBtn = document.getElementById('facebookLoginBtn');
+            const originalText = fbBtn.innerHTML;
+
+            FB.login(async function(response) {
+                if (response.authResponse) {
+                    fbBtn.innerHTML = '<span>Signing in...</span>';
+                    fbBtn.disabled = true;
+
+                    try {
+                        const result = await window.blackonnAuth.facebookLogin(response.authResponse.accessToken);
+                        if (result.success) {
+                            const urlParams = new URLSearchParams(window.location.search);
+                            const redirectTo = urlParams.get('redirect');
+                            if (redirectTo) {
+                                window.location.href = decodeURIComponent(redirectTo);
+                            } else if (result.role === 'admin') {
+                                window.location.href = 'admin.html';
+                            } else {
+                                window.location.href = 'profile.html';
+                            }
+                        } else {
+                            showLoginError(result.error || 'Facebook login failed');
+                        }
+                    } catch (error) {
+                        console.error('Facebook login error:', error);
+                        showLoginError('Facebook login failed. Please try again.');
+                    } finally {
+                        fbBtn.innerHTML = originalText;
+                        fbBtn.disabled = false;
+                    }
+                } else {
+                    // User cancelled login or did not authorize
+                }
+            }, { scope: 'public_profile,email' });
+        });
+    </script>
+
+<!-- Footer-->
+<footer class="footer" id="contact">
+  <div class="logo">
+    <img src="assets/img/BLACKONN 004_page-0001.png" style="width:150px;height:50px;" alt="BLACKONN Logo">
+    <p style="font-size:16px; line-height:1.6; margin-top:15px;">
+    Each creation that bears our name is more than fabric and thread — it is an embodiment of artistry.</p>
+  </div>
+  <div>
+    <h3>The Atelier</h3>
+    <ul>
+      <li><a href="#">Shop</a></li>
+      <li><a href="#">Category</a></li>
+      <li><a href="contact.html">Contact Info</a></li>
+    </ul>
+  </div>
+  <div>
+    <h3>Regimen</h3>
+    <ul>
+      <li><a href="return-policy.html">Return Policy</a></li>
+      <li><a href="shipping.html">Shipping & Delivery</a></li>
+      <li><a href="refund-policy.html">Refund Policy</a></li>
+      <li><a href="cancellation-policy.html">Cancellation Policy</a></li>
+      <li><a href="payment-policy.html">Payment Policy</a></li>
+      <li><a href="privacy-policy.html">Privacy Policy</a></li>
+    </ul>
+  </div>
+  <div>
+    <h3>Contact Us</h3>
+    <div class="socials">
+      <a href="https://www.facebook.com/share/1GhKYo1Bc6/" target="_blank" rel="noopener" aria-label="Facebook">
+        <i class="ri-facebook-fill"></i>
+      </a>
+      <a href="https://www.instagram.com/blackonnindia?igsh=ZXB6azlkM2MzZW82" target="_blank" rel="noopener" aria-label="Instagram">
+        <i class="ri-instagram-fill"></i>
+      </a>
+      <a href="https://wa.me/+919732726750" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <i class="ri-whatsapp-fill"></i>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<div class="bottom">
+  © BLACKONN 2025. All rights reserved · <a href="terms.html">Terms & Conditions</a>
+</div>
+
+<style>
+.footer { 
+  opacity: 1 !important;
+  padding: 100px 8% 24px !important;
+  color: #000 !important;
+  display: grid !important;
+  grid-template-columns: 2fr 1fr 1fr 1fr !important;
+  gap: 60px !important;
+  align-items: start !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  overflow: visible !important;
+  visibility: visible !important;
+  position: relative !important;
+  z-index: 1 !important;
+  transition: none !important;
+  transform: translateY(0) !important;
+}
+.footer > div {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 15px !important;
+  visibility: visible !important;
+  min-width: 0 !important;
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+.footer .logo {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  visibility: visible !important;
+}
+.footer h3 {
+  color: #000 !important;
+  font-size: 1.1rem !important;
+  margin: 0 !important;
+  visibility: visible !important;
+}
+.footer a {
+  color: #666 !important;
+}
+.footer a:hover {
+  color: #000 !important;
+}
+.footer ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer li {
+  margin: 0;
+}
+.footer .logo img {
+  width: 150px;
+  height: 50px;
+  display: block !important;
+  visibility: visible !important;
+}
+.footer .logo p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-top: 15px;
+  color: #666 !important;
+  visibility: visible !important;
+}
+.footer .socials {
+  display: flex;
+  gap: 10px;
+}
+.footer .socials a {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #e5e5e5;
+  color: #000 !important;
+  font-size: 18px;
+  transition: 0.3s;
+}
+.footer .socials a:hover {
+  transform: translateY(-4px);
+  background: rgba(0, 0, 0, 0.1);
+}
+.bottom {
+  background: #eef3f8 !important;
+  padding: 10px 20px !important;
+  text-align: center !important;
+  color: #666 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 40px !important;
+  margin-top: 100px !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+.bottom a {
+  color: #000;
+  text-decoration: none;
+}
+.bottom a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile Responsive Footer */
+@media (max-width: 980px) {
+  .footer {
+    grid-template-columns: 1fr !important;
+    padding: 40px 6% !important;
+    gap: 36px !important;
+  }
+  .footer > div {
+    align-items: flex-start !important;
+  }
+}
+@media (max-width: 768px) {
+  .footer {
+    padding: 30px 5% !important;
+    gap: 30px !important;
+  }
+  .footer h3 {
+    font-size: 1rem !important;
+  }
+  .footer .logo p {
+    font-size: 14px !important;
+  }
+  .bottom {
+    margin-top: 60px !important;
+    padding: 10px 15px !important;
+    font-size: 13px !important;
+  }
+  .login-box {
+    padding: 40px 25px !important;
+  }
+  .login-header h1 {
+    font-size: 26px !important;
+  }
+}
+@media (max-width: 480px) {
+  .footer {
+    padding: 25px 4% !important;
+    gap: 25px !important;
+  }
+  .footer .logo img {
+    width: 120px !important;
+    height: auto !important;
+  }
+  .bottom {
+    margin-top: 40px !important;
+    flex-direction: column !important;
+    gap: 5px !important;
+  }
+  .login-box {
+    padding: 30px 20px !important;
+  }
+  .login-header h1 {
+    font-size: 22px !important;
+  }
+}
+</style>
+<script>
+      document.addEventListener('contextmenu', function (e) {
+      e.preventDefault();
+      });
+    </script>
+    <script src="assets/js/analytics.js"></script>
+
+</body>
+</html>

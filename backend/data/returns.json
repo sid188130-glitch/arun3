@@ -1,0 +1,47 @@
+[
+  {
+    "id": "RET-1766587536124",
+    "orderId": "ORD1766580650732",
+    "userId": "user_2a284f40-0d25-4bd2-bb9c-c8a2c978a6f8",
+    "items": [
+      {
+        "productId": "prod-35adae3a",
+        "name": "abc",
+        "size": "S",
+        "color": "#000",
+        "quantity": 1,
+        "price": 3333
+      }
+    ],
+    "reason": "defective",
+    "description": "wfqwfef",
+    "status": "Approved",
+    "refundAmount": 3333,
+    "requestedAt": "2025-12-24T14:45:36.124Z",
+    "createdAt": "2025-12-24T14:45:36.124Z",
+    "updatedAt": "2025-12-24T14:46:32.178Z"
+  },
+  {
+    "id": "RET-1766593081481",
+    "orderId": "ORD1766592287818",
+    "userId": "user_6e48c6be-57a4-477f-98e6-eeb2527da9e8",
+    "items": [
+      {
+        "productId": "prod-35adae3a",
+        "name": "abc",
+        "size": "S",
+        "color": "#000",
+        "quantity": 1,
+        "price": 3333,
+        "image": "/uploads/products/1766412667588_5xglwp.png"
+      }
+    ],
+    "reason": "size_issue",
+    "description": "aaxaa",
+    "status": "Pickup Scheduled",
+    "refundAmount": 3333,
+    "requestedAt": "2025-12-24T16:18:01.481Z",
+    "createdAt": "2025-12-24T16:18:01.481Z",
+    "updatedAt": "2025-12-25T09:26:03.318Z"
+  }
+]

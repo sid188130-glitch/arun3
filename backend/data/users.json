@@ -1,0 +1,63 @@
+[
+  {
+    "id": "admin",
+    "name": "Admin",
+    "email": "hello@blackonn.com",
+    "password": "$2a$12$4Gyjha2uwnrHhB.vbefui.UtGr7QPQKYxjcRz.XXyWutaLhBDDM4e",
+    "role": "admin",
+    "createdAt": "2025-12-20T18:09:44.254Z",
+    "lastLogin": "2025-12-25T09:25:38.085Z",
+    "failedAttempts": 0,
+    "lockedUntil": null
+  },
+  {
+    "id": "user_2a284f40-0d25-4bd2-bb9c-c8a2c978a6f8",
+    "name": "Arunava Malakar",
+    "email": "arunavamalakar789@gmail.com",
+    "phone": "9732726750",
+    "password": "$2a$12$a6GwrzOMOhFTXRgGxsSUCemdgcUHyLJ/neS3sU9MvXVwmJt1MEGwC",
+    "role": "customer",
+    "createdAt": "2025-12-22T15:12:35.666Z",
+    "lastLogin": "2025-12-24T14:46:57.853Z",
+    "failedAttempts": 0,
+    "lockedUntil": null,
+    "addresses": [
+      {
+        "id": "addr-1766579205928",
+        "label": "home",
+        "name": "Arunava Malakar",
+        "phone": "9732726750",
+        "street": "Betai Road",
+        "city": "Plassey",
+        "state": "West Bengal",
+        "pincode": "741156",
+        "createdAt": "2025-12-24T12:26:45.928Z"
+      }
+    ]
+  },
+  {
+    "id": "user_6e48c6be-57a4-477f-98e6-eeb2527da9e8",
+    "name": "Pritam Pandit",
+    "email": "padit372@gmail.com",
+    "phone": "8670328717",
+    "password": "$2a$12$cj.x1oCMt6YXccsm.26m5O9M8OJwmyQCjVzQt8a0ucA9DaqUxKqOS",
+    "role": "customer",
+    "createdAt": "2025-12-24T16:02:51.318Z",
+    "lastLogin": "2025-12-25T09:26:36.249Z",
+    "failedAttempts": 0,
+    "lockedUntil": null,
+    "addresses": [
+      {
+        "id": "addr-1766592287666",
+        "label": "home",
+        "name": "Pritam Pandit",
+        "phone": "8670328717",
+        "street": "jdjdjdoddddo",
+        "city": "pssey",
+        "state": "mumbai",
+        "pincode": "741156",
+        "createdAt": "2025-12-24T16:04:47.666Z"
+      }
+    ]
+  }
+]

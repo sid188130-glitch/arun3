@@ -1,0 +1,37 @@
+[
+  {
+    "id": "prod-35adae3a",
+    "name": "abc",
+    "price": 3333,
+    "color": "ALL",
+    "size": "ALL",
+    "description": "dvv",
+    "stock": 110,
+    "position": 1,
+    "image": "/uploads/products/1766412667588_5xglwp.png",
+    "thumbImages": [
+      "/uploads/products/1766412667617_nm6vr3.png",
+      "/uploads/products/1766412667629_wclq0n.png"
+    ],
+    "createdAt": "2025-12-22T14:11:07.673Z",
+    "updatedAt": "2025-12-22T14:11:07.673Z"
+  },
+  {
+    "id": "prod-ff67ca95",
+    "name": "ccd",
+    "price": 1111,
+    "color": "Black",
+    "size": "ALL",
+    "description": "",
+    "stock": 10,
+    "position": 2,
+    "image": "/uploads/products/1766415936806_t1ojto.png",
+    "thumbImages": [
+      "/uploads/products/1766415936857_hn6vle.png",
+      "/uploads/products/1766415936860_7xex3v.png",
+      "/uploads/products/1766415936868_jf4si5.png"
+    ],
+    "createdAt": "2025-12-22T15:05:36.921Z",
+    "updatedAt": "2025-12-22T15:05:36.921Z"
+  }
+]

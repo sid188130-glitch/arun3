@@ -1,0 +1,174 @@
+[
+  {
+    "id": "ORD1766509918373",
+    "userId": "user_2a284f40-0d25-4bd2-bb9c-c8a2c978a6f8",
+    "userEmail": "arunavamalakar789@gmail.com",
+    "userName": "Arunava Malakar",
+    "items": [
+      {
+        "id": "abc_1766508546210",
+        "name": "abc",
+        "size": "S",
+        "color": "#000",
+        "quantity": 1,
+        "price": 3333
+      }
+    ],
+    "shippingInfo": {
+      "name": "Arunava Malakar",
+      "email": "arunavamalakar789@gmail.com",
+      "phone": "9732726750",
+      "address": "Betai Road",
+      "city": "Plassey",
+      "state": "West Bengal",
+      "postalCode": "741156",
+      "country": "India"
+    },
+    "paymentMethod": "upi",
+    "subtotal": 3333,
+    "shipping": 0,
+    "total": 3333,
+    "status": "Shipped",
+    "paymentStatus": "Awaiting Payment",
+    "createdAt": "2025-12-23T17:11:58.373Z",
+    "updatedAt": "2025-12-24T13:27:52.672Z"
+  },
+  {
+    "id": "ORD1766579205997",
+    "userId": "user_2a284f40-0d25-4bd2-bb9c-c8a2c978a6f8",
+    "userEmail": "arunavamalakar789@gmail.com",
+    "userName": "Arunava Malakar",
+    "items": [
+      {
+        "id": "abc_1766579184750",
+        "name": "abc",
+        "size": "S",
+        "color": "#000",
+        "quantity": 1,
+        "price": 3333
+      }
+    ],
+    "shippingInfo": {
+      "name": "Arunava Malakar",
+      "email": "arunavamalakar789@gmail.com",
+      "phone": "9732726750",
+      "address": "Betai Road",
+      "city": "Plassey",
+      "state": "West Bengal",
+      "postalCode": "741156",
+      "country": "India"
+    },
+    "paymentMethod": "upi",
+    "subtotal": 3333,
+    "shipping": 0,
+    "total": 3333,
+    "status": "Processing",
+    "paymentStatus": "Awaiting Payment",
+    "createdAt": "2025-12-24T12:26:45.997Z",
+    "updatedAt": "2025-12-24T13:27:49.211Z"
+  },
+  {
+    "id": "ORD1766579545315",
+    "userId": "user_2a284f40-0d25-4bd2-bb9c-c8a2c978a6f8",
+    "userEmail": "arunavamalakar789@gmail.com",
+    "userName": "Arunava Malakar",
+    "items": [
+      {
+        "id": "abc_1766579184750",
+        "name": "abc",
+        "size": "S",
+        "color": "#000",
+        "quantity": 1,
+        "price": 3333
+      }
+    ],
+    "shippingInfo": {
+      "name": "Arunava Malakar",
+      "email": "arunavamalakar789@gmail.com",
+      "phone": "9732726750",
+      "address": "Betai Road",
+      "city": "Plassey",
+      "state": "West Bengal",
+      "postalCode": "741156",
+      "country": "India"
+    },
+    "paymentMethod": "upi",
+    "subtotal": 3333,
+    "shipping": 0,
+    "total": 3333,
+    "status": "Cancelled",
+    "paymentStatus": "Awaiting Payment",
+    "createdAt": "2025-12-24T12:32:25.315Z",
+    "updatedAt": "2025-12-24T13:27:47.240Z"
+  },
+  {
+    "id": "ORD1766580462014",
+    "userId": "user_2a284f40-0d25-4bd2-bb9c-c8a2c978a6f8",
+    "userEmail": "arunavamalakar789@gmail.com",
+    "userName": "Arunava Malakar",
+    "items": [
+      {
+        "id": "abc_1766580346880",
+        "name": "abc",
+        "size": "S",
+        "color": "#000",
+        "quantity": 1,
+        "price": 3333
+      }
+    ],
+    "shippingInfo": {
+      "name": "Arunava Malakar",
+      "email": "arunavamalakar789@gmail.com",
+      "phone": "9732726750",
+      "address": "Betai Road",
+      "city": "Plassey",
+      "state": "West Bengal",
+      "postalCode": "741156",
+      "country": "India"
+    },
+    "paymentMethod": "upi",
+    "subtotal": 3333,
+    "shipping": 0,
+    "total": 3333,
+    "status": "Delivered",
+    "paymentStatus": "Completed",
+    "createdAt": "2025-12-24T12:47:42.014Z",
+    "updatedAt": "2025-12-24T13:27:44.518Z"
+  },
+  {
+    "id": "ORD1766652395367",
+    "userId": "user_6e48c6be-57a4-477f-98e6-eeb2527da9e8",
+    "userEmail": "padit372@gmail.com",
+    "userName": "Pritam Pandit",
+    "items": [
+      {
+        "id": "prod-35adae3a",
+        "name": "abc",
+        "size": "S",
+        "color": "#0b85c9",
+        "quantity": 1,
+        "price": 3333,
+        "image": "/uploads/products/1766412667588_5xglwp.png",
+        "productId": "prod-35adae3a"
+      }
+    ],
+    "shippingInfo": {
+      "name": "Pritam Pandit",
+      "email": "padit372@gmail.com",
+      "phone": "8670328717",
+      "address": "jdjdjdoddddo",
+      "city": "pssey",
+      "state": "mumbai",
+      "postalCode": "741156",
+      "country": "India"
+    },
+    "paymentMethod": "upi",
+    "subtotal": 3333,
+    "shipping": 0,
+    "total": 3333,
+    "status": "Cancelled",
+    "paymentStatus": "Completed",
+    "createdAt": "2025-12-25T08:46:35.367Z",
+    "updatedAt": "2025-12-25T09:26:14.724Z"
+  }
+]

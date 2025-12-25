@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="theme-color" content="#0b0b0b">
+      <meta name="mobile-web-app-capable" content="yes">
+      <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+      
+      <!-- SEO Meta Tags -->
+      <title>BLACKONN - Premium Black Clothing & Streetwear | Shop Online</title>
+      <meta name="description" content="Shop premium black clothing at BLACKONN. Discover stylish oversized t-shirts, hoodies, caps, bags & more. Free shipping on orders above ₹999. Quality streetwear from Kolkata, India.">
+      <meta name="keywords" content="black clothing, streetwear, oversized t-shirts, hoodies, caps, bags, premium fashion, BLACKONN, India, Kolkata, online shopping">
+      <meta name="author" content="BLACKONN">
+      <meta name="robots" content="index, follow">
+      <link rel="canonical" href="https://blackonn.com/">
+      
+      <!-- Open Graph / Facebook -->
+      <meta property="og:type" content="website">
+      <meta property="og:url" content="https://blackonn.com/">
+      <meta property="og:title" content="BLACKONN - Premium Black Clothing & Streetwear">
+      <meta property="og:description" content="Discover premium black clothing and streetwear. Stylish oversized t-shirts, hoodies, caps & more with free shipping.">
+      <meta property="og:image" content="assets/img/BLACKONN 004_page-0001.png">
+      <meta property="og:locale" content="en_IN">
+      <meta property="og:site_name" content="BLACKONN">
+      
+      <!-- Twitter -->
+      <meta name="twitter:card" content="summary_large_image">
+      <meta name="twitter:url" content="https://blackonn.com/">
+      <meta name="twitter:title" content="BLACKONN - Premium Black Clothing & Streetwear">
+      <meta name="twitter:description" content="Shop premium black clothing. Stylish oversized t-shirts, hoodies, caps & more with free shipping.">
+      <meta name="twitter:image" content="assets/img/BLACKONN 004_page-0001.png">
+      
+      <!-- Structured Data - Organization -->
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "BLACKONN",
+        "url": "https://blackonn.com",
+        "logo": "https://blackonn.com/assets/img/favicon.png",
+        "description": "Premium black clothing and streetwear brand from Kolkata, India",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kolkata",
+          "addressRegion": "West Bengal",
+          "addressCountry": "IN"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+91-9732726750",
+          "email": "hello@blackonn.com",
+          "contactType": "customer service"
+        },
+        "sameAs": [
+          "https://www.instagram.com/blackonnindia",
+          "https://www.facebook.com/share/1GhKYo1Bc6/"
+        ]
+      }
+      </script>
+      
+      <style>
+        html { background: #ffffff; }
+        body { background: #ffffff; }
+        /* Keep navbar #eef3f8 even when scrolled on home page */
+        .nav, .nav.nav-scrolled {
+          background: #eef3f8 !important;
+          -webkit-backdrop-filter: none !important;
+          backdrop-filter: none !important;
+        }
+        .footer *, .footer *::before, .footer *::after,
+        .bottom *, .bottom *::before, .bottom *::after {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+        .cart-count {
+          display: none !important;
+        }
+        .cart-count.show {
+          display: flex !important;
+        }
+        .nav-icons {
+          display: none !important;
+        }
+        .footer { 
+          padding: 100px 8% 24px !important;
+          color: #000 !important;
+          display: grid !important;
+          grid-template-columns: 2fr 1fr 1fr 1fr !important;
+          gap: 60px !important;
+          align-items: start !important;
+          max-width: 100% !important;
+          width: 100% !important;
+          overflow: visible !important;
+          visibility: visible !important;
+          position: relative !important;
+          z-index: 1 !important;
+        }
+        .footer > div {
+          display: flex !important;
+          flex-direction: column !important;
+          gap: 15px !important;
+          visibility: visible !important;
+          min-width: 0 !important;
+        }
+        .footer .logo {
+          display: flex !important;
+          flex-direction: column !important;
+          align-items: flex-start !important;
+          visibility: visible !important;
+        }
+        .footer h3 {
+          color: #000 !important;
+          font-size: 1.1rem !important;
+          margin: 0 !important;
+          visibility: visible !important;
+        }
+        .footer a {
+          color: #666 !important;
+        }
+        .footer a:hover {
+          color: #000 !important;
+        }
+        .footer ul {
+          list-style: none !important;
+          display: flex !important;
+          flex-direction: column !important;
+          gap: 10px !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+        .footer li {
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+        .footer .logo img {
+          width: 150px;
+          height: 50px;
+          display: block !important;
+          visibility: visible !important;
+        }
+        .footer .logo p {
+          font-size: 16px;
+          line-height: 1.6;
+          margin-top: 15px;
+          color: #666 !important;
+          visibility: visible !important;
+        }
+        .footer .socials {
+          display: flex;
+          gap: 10px;
+        }
+        .footer .socials a {
+          width: 38px;
+          height: 38px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 10px;
+          background: #e5e5e5;
+          color: #000 !important;
+          font-size: 18px;
+          transition: 0.3s;
+        }
+        .footer .socials a:hover {
+          transform: translateY(-4px);
+          background: rgba(0, 0, 0, 0.1);
+        }
+        .bottom {
+          background: #eef3f8 !important;
+          padding: 10px 20px !important;
+          text-align: center !important;
+          color: #666 !important;
+          display: flex !important;
+          align-items: center !important;
+          justify-content: center !important;
+          min-height: 40px !important;
+          margin-top: 100px !important;
+          width: 100% !important;
+          box-sizing: border-box !important;
+        }
+        .bottom a {
+          color: #000;
+          text-decoration: none;
+        }
+        .bottom a:hover {
+          text-decoration: underline;
+        }
+        
+        /* Mobile Responsive Styles */
+        @media (max-width: 980px) {
+          .footer {
+            grid-template-columns: 1fr !important;
+            padding: 40px 6% !important;
+            gap: 36px !important;
+          }
+          .footer > div {
+            align-items: flex-start !important;
+          }
+        }
+        @media (max-width: 768px) {
+          .footer {
+            padding: 30px 5% !important;
+            gap: 30px !important;
+          }
+          .footer h3 {
+            font-size: 1rem !important;
+          }
+          .footer .logo p {
+            font-size: 14px !important;
+          }
+          .bottom {
+            margin-top: 60px !important;
+            padding: 10px 15px !important;
+            font-size: 13px !important;
+          }
+        }
+        @media (max-width: 480px) {
+          .footer {
+            padding: 25px 4% !important;
+            gap: 25px !important;
+          }
+          .footer .logo img {
+            width: 120px !important;
+            height: auto !important;
+          }
+          .bottom {
+            margin-top: 40px !important;
+            flex-direction: column !important;
+            gap: 5px !important;
+          }
+        }
+      </style>
+      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+      <!-- remixicon icons link -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.min.css">
+      <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+      <link rel="stylesheet" href="assets/css/styles.css">
+      <title>BLACKONN</title>
+    </head>
+    <body>
+
+    <!-- Premium Glass Hamburger Navbar -->
+    <header class="nav">
+      <div class="nav-container">
+        <div class="logo">
+          <a href="index.html">
+            <img src="assets/img/BLACKONN 004_page-0001.png" style="width:175px;height:50px; margin-bottom:15px;" alt="BLACKONN Logo">
+          </a>
+        </div>
+
+        <div class="nav-right">
+          <div class="nav-icons">
+            <a href="login.html" class="nav-icon login-icon" id="loginIcon" title="Login">
+              <i class="ri-user-line"></i>
+            </a>
+            <a href="cart.html" class="nav-icon cart-icon" id="cartIcon" title="Shopping Cart">
+              <i class="ri-shopping-cart-line"></i>
+              <span class="cart-count" id="cartCount">0</span>
+            </a>
+          </div>
+          <button class="hamburger" id="menuBtn" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+          <span class="hamburger-indicator" id="hamburgerIndicator"></span>
+        </div>
+      </div>
+    </header>
+    <!-- Premium Glass Hamburger Navbar End-->
+
+    <!-- Fullscreen Menu -->
+    <div class="fullscreen-menu" id="fullMenu">
+      <button class="close-menu" id="closeMenu">×</button>
+      <ul>
+        <li><a href="#shop" aria-label="Shop"><i class="ri-shopping-bag-line"></i></a></li>
+        <li><a href="#contact" aria-label="Contact information"><i class="ri-information-line"></i></a></li>
+        <li><a href="#contact" aria-label="Email"><i class="ri-mail-line"></i></a></li>
+        <li><a href="cart.html" title="Shopping Cart" aria-label="Shopping Cart"><i class="ri-shopping-cart-line"></i><span class="cart-count" id="menuCartCount">0</span></a></li>
+        <li><a href="login.html" title="Login" aria-label="Login"><i class="ri-user-line"></i></a></li>
+      </ul>
+    </div>
+
+    <script>
+            // Auto-logout for all users after 10 minutes of inactivity
+            let lastUserActivity = Date.now();
+            function resetUserActivityTimer() {
+              lastUserActivity = Date.now();
+            }
+            ['click','mousemove','keydown','scroll','touchstart'].forEach(evt => {
+              window.addEventListener(evt, resetUserActivityTimer, true);
+            });
+            setInterval(() => {
+              // Check if user has a token (logged in via API)
+              const hasToken = window.blackonnAuth && window.blackonnAuth.hasToken();
+              if (hasToken && Date.now() - lastUserActivity > 10 * 60 * 1000) {
+                window.blackonnAuth.logout();
+                window.location.href = 'login.html';
+              }
+            }, 10000); // check every 10 seconds
+      // Menu Toggle
+      const menuBtn = document.getElementById('menuBtn');
+      const fullMenu = document.getElementById('fullMenu');
+      const closeMenu = document.getElementById('closeMenu');
+
+      menuBtn.addEventListener('click', () => {
+        // open menu
+        fullMenu.style.display = 'flex';
+        fullMenu.classList.remove('closing');
+        fullMenu.classList.add('open');
+        menuBtn.classList.add('open');
+      });
+
+      function closeFullMenu(){
+        // add closing animation class then hide after animation
+        fullMenu.classList.add('closing');
+        fullMenu.classList.remove('open');
+        // animate hamburger back to closed state with a small closing class
+        menuBtn.classList.add('closing');
+        menuBtn.classList.remove('open');
+        setTimeout(()=>{
+          menuBtn.classList.remove('closing');
+          fullMenu.style.display = 'none';
+          fullMenu.classList.remove('closing');
+        }, 350);
+      }
+
+      closeMenu.addEventListener('click', closeFullMenu);
+
+      /* Close menu when a link is clicked */
+      fullMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', closeFullMenu);
+      });
+
+      // Update cart count from API
+      async function updateCartCount() {
+        const cartCount = document.getElementById('cartCount');
+        const menuCartCount = document.getElementById('menuCartCount');
+        const hamburgerIndicator = document.getElementById('hamburgerIndicator');
+        
+        // Check if API is available (loaded later in page)
+        if (typeof API === 'undefined') {
+          return;
+        }
+        
+        try {
+          const cartData = await API.cart.get();
+          const cart = cartData.cart || [];
+          const totalQuantity = cart.reduce((sum, item) => sum + item.quantity, 0);
+          
+          if (cartCount) {
+            cartCount.textContent = totalQuantity;
+            if (totalQuantity > 0) {
+              cartCount.classList.add('show');
+            } else {
+              cartCount.classList.remove('show');
+            }
+          }
+          if (menuCartCount) {
+            menuCartCount.textContent = totalQuantity;
+            if (totalQuantity > 0) {
+              menuCartCount.classList.add('show');
+            } else {
+              menuCartCount.classList.remove('show');
+            }
+          }
+          if (hamburgerIndicator) {
+            if (totalQuantity > 0) {
+              hamburgerIndicator.classList.add('show');
+            } else {
+              hamburgerIndicator.classList.remove('show');
+            }
+          }
+        } catch (error) {
+          console.error('Failed to update cart count:', error);
+          // Reset counts on error
+          if (cartCount) {
+            cartCount.textContent = '0';
+            cartCount.classList.remove('show');
+          }
+          if (menuCartCount) {
+            menuCartCount.textContent = '0';
+            menuCartCount.classList.remove('show');
+          }
+          if (hamburgerIndicator) {
+            hamburgerIndicator.classList.remove('show');
+          }
+        }
+      }
+
+      // Update cart count on page load
+      updateCartCount();
+
+      // Listen for storage changes (when adding to cart)
+      window.addEventListener('storage', updateCartCount);
+
+      // Cart icon will navigate via href link
+      
+      // Login icon click handler
+      const loginIcon = document.getElementById('loginIcon');
+      if (loginIcon) {
+        loginIcon.addEventListener('click', (e) => {
+          e.preventDefault();
+          // TODO: Navigate to login page
+          showToast('Login feature coming soon!', 'info');
+        });
+      }
+    </script>
+    <!-- Fullscreen Menu End-->
+
+    <!-- Video Slider -->
+    <main class="main">
+      <div class="slider-wrapper">
+        <div class="slider-track" id="sliderTrack">
+          <!-- Slides loaded dynamically from API -->
+          <div class="slide-loading" style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:#1f2937;color:#fff;">
+            <i class="ri-loader-4-line" style="font-size:2rem;animation:spin 1s linear infinite;"></i>
+          </div>
+        </div>
+        
+        <div class="dots" id="dots">
+          <!-- Dots generated dynamically -->
+        </div>
+      </div>
+
+      <script>
+        // Dynamic Slider - Loaded from API
+        let slidesData = [];
+        let slideIndex = 0;
+        let slideLoop = null;
+        const slideDuration = 6000; // 6 seconds
+
+        async function loadHeroSlides() {
+          const track = document.getElementById("sliderTrack");
+          const dotsContainer = document.getElementById("dots");
+          
+          try {
+            const response = await API.slides.getAll();
+            slidesData = response.slides || [];
+            
+            if (slidesData.length === 0) {
+              // Fallback if no slides in database
+              track.innerHTML = `<div style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:#1f2937;color:#fff;">
+                <p>No slides configured</p>
+              </div>`;
+              return;
+            }
+            
+            // Helper to normalize media URLs (make relative uploads absolute if needed)
+            const normalizeMediaUrl = (u) => {
+              try {
+                if (!u) return u;
+                // If URL is relative (starts with /), prefix with API base URL
+                if (u.startsWith('/')) {
+                  const base = (typeof API !== 'undefined' && API.getBaseUrl) ? API.getBaseUrl() : window.location.origin;
+                  return base.replace(/\/$/, '') + u;
+                }
+                return u;
+              } catch (e) {
+                return u;
+              }
+            };
+
+            // Render slides (use normalized URLs)
+            track.innerHTML = slidesData.map(slide => {
+              const src = normalizeMediaUrl(slide.src || '');
+              if (slide.type === 'video') {
+                return `<video src="${src}" muted playsinline preload="auto"></video>`;
+              } else {
+                return `<img src="${src}" alt="${slide.title || 'Hero Image'}" style="width:100%;height:100%;object-fit:cover;" />`;
+              }
+            }).join('');
+            
+            // Render dots
+            dotsContainer.innerHTML = slidesData.map((_, i) => 
+              `<div class="dot ${i === 0 ? 'active' : ''}" data-i="${i}"></div>`
+            ).join('');
+            
+            // Initialize slider
+            initSlider();
+          } catch (error) {
+            console.error('Failed to load slides:', error);
+            // Show error state
+            track.innerHTML = `<div style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:#1f2937;color:#fff;">
+              <p>Unable to load slides</p>
+            </div>`;
+          }
+        }
+
+        function initSlider() {
+          const track = document.getElementById("sliderTrack");
+          const dots = document.querySelectorAll(".dot");
+          const slides = track.querySelectorAll("video, img");
+          const wrapper = track.closest('.slider-wrapper');
+          
+          if (slides.length === 0) return;
+
+          // Ensure hardware-accelerated transform
+          track.style.willChange = 'transform';
+
+          function goToSlide(i) {
+            slideIndex = i;
+            // Use pixel-based translate for compatibility with touch dragging
+            const slideW = wrapper ? wrapper.clientWidth : track.clientWidth;
+            track.style.transition = 'transform 600ms ease-in-out';
+            track.style.transform = `translateX(${ -i * slideW }px)`;
+
+            slides.forEach((s, x) => {
+              if (s.tagName === 'VIDEO') {
+                if (x === i) {
+                  s.currentTime = 0;
+                  s.play().catch(() => {});
+                } else {
+                  s.pause();
+                }
+              }
+            });
+
+            dots.forEach(d => d.classList.remove("active"));
+            if (dots[i]) dots[i].classList.add("active");
+          }
+
+          dots.forEach(dot => {
+            dot.onclick = () => {
+              goToSlide(parseInt(dot.dataset.i));
+              restartLoop();
+            };
+          });
+
+          function startLoop() {
+            return setInterval(() => {
+              slideIndex = (slideIndex + 1) % slides.length;
+              goToSlide(slideIndex);
+            }, slideDuration);
+          }
+
+          function restartLoop() {
+            if (slideLoop) clearInterval(slideLoop);
+            slideLoop = startLoop();
+          }
+
+          // Touch / swipe support for mobile
+          (function enableTouch() {
+            if (!('ontouchstart' in window)) return;
+
+            let startX = 0;
+            let startY = 0;
+            let deltaX = 0;
+            let isDragging = false;
+            let isScrolling = false;
+
+            function getSlideWidth() {
+              return wrapper ? wrapper.clientWidth : track.clientWidth;
+            }
+
+            function onTouchStart(e) {
+              if (!e.touches || e.touches.length > 1) return;
+              startX = e.touches[0].clientX;
+              startY = e.touches[0].clientY;
+              deltaX = 0;
+              isDragging = true;
+              isScrolling = false;
+              // Pause loop while interacting
+              if (slideLoop) clearInterval(slideLoop);
+              track.style.transition = 'none';
+            }
+
+            function onTouchMove(e) {
+              if (!isDragging) return;
+              const touch = e.touches[0];
+              const moveX = touch.clientX;
+              const moveY = touch.clientY;
+              deltaX = moveX - startX;
+              const absX = Math.abs(deltaX);
+              const absY = Math.abs(moveY - startY);
+
+              // If vertical movement is larger, flag as scrolling and let the page scroll
+              if (!isScrolling && absY > absX) {
+                isScrolling = true;
+                isDragging = false;
+                // restart autoplay
+                restartLoop();
+                return;
+              }
+
+              // Prevent page scroll when horizontal swipe
+              if (!isScrolling) e.preventDefault();
+
+              const slideW = getSlideWidth();
+              const translate = -slideIndex * slideW + deltaX;
+              track.style.transform = `translateX(${translate}px)`;
+            }
+
+            function onTouchEnd() {
+              if (!isDragging) return;
+              isDragging = false;
+              const slideW = getSlideWidth();
+              const threshold = Math.min(50, slideW * 0.18); // px
+
+              // Restore transition
+              track.style.transition = 'transform 400ms ease';
+
+              if (deltaX > threshold && slideIndex > 0) {
+                goToSlide(slideIndex - 1);
+              } else if (deltaX < -threshold && slideIndex < slides.length - 1) {
+                goToSlide(slideIndex + 1);
+              } else {
+                goToSlide(slideIndex);
+              }
+
+              // Restart autoplay
+              restartLoop();
+            }
+
+            wrapper.addEventListener('touchstart', onTouchStart, { passive: true });
+            wrapper.addEventListener('touchmove', onTouchMove, { passive: false });
+            wrapper.addEventListener('touchend', onTouchEnd);
+            wrapper.addEventListener('touchcancel', onTouchEnd);
+          })();
+
+          // Start slider
+          goToSlide(0);
+          slideLoop = startLoop();
+
+          // Recalculate positions on resize
+          window.addEventListener('resize', () => {
+            // Re-apply current slide transform using new width
+            goToSlide(slideIndex);
+          });
+        }
+
+        // Load slides when API is ready
+        document.addEventListener('DOMContentLoaded', () => {
+          // Wait a bit for API to initialize
+          setTimeout(loadHeroSlides, 100);
+        });
+      </script>
+      <!-- Video Slider -->
+       
+      <section class="section">
+        <div class="collections-title">
+          OUR COLLECTIONS
+        </div>
+      </section>
+    </main>
+
+      <div class="container" id="shop">
+      <!-- Dynamic products loaded from API -->
+      <div id="productsContainer">
+        <!-- Products will be rendered here by JavaScript -->
+        <div class="loading-products" style="text-align:center;padding:60px;color:#666;">
+          <i class="ri-loader-4-line" style="font-size:2rem;animation:spin 1s linear infinite;display:inline-block;"></i>
+          <p style="margin-top:16px;">Loading products...</p>
+        </div>
+      </div>
+      </div>
+      <!-- 6 products zigzag (R L R L R L) End-->
+
+      <style>
+        @keyframes spin {
+          from { transform: rotate(0deg); }
+          to { transform: rotate(360deg); }
+        }
+      </style>
+
+      <!-- Static Store for GitHub Pages -->
+      <script src="assets/js/store.js"></script>
+      <!-- API Client for Full-Stack Mode -->
+      <script src="assets/js/api.js"></script>
+      <script src="assets/js/security.js"></script>
+      <script>
+        console.log('[INIT] Home page script loaded');
+        let products = [];
+
+        // Embedded products data (no fetch required - GitHub Pages compatible)
+        const EMBEDDED_PRODUCTS = [
+          { id: "prod-001", name: "Over Sized T-Shirt", price: 1499, color: "Black", size: "All", description: "Comfortable oversized t-shirt made from premium cotton. Perfect for casual wear with a relaxed fit.", position: 1, image: "/uploads/products/1766256485041_oorxuo.png", thumbImages: ["/uploads/products/1766256485041_oorxuo.png", "/uploads/products/1766300543944_lcdhiw.png"] },
+          { id: "prod-002", name: "Slim Fit T-Shirt", price: 599, color: "Red and Blue", size: "All", description: "Slim fit t-shirt available in red and blue. Made from breathable fabric for all-day comfort.", position: 2, image: "/uploads/products/1766256517720_hcxarp.png", thumbImages: ["/uploads/products/1766256517720_hcxarp.png", "/uploads/products/1766304774184_nz59z8.png"] },
+          { id: "prod-003", name: "CAP", price: 399, color: "Black", size: "All", description: "Classic black cap with adjustable strap. Made from durable materials for everyday use.", position: 3, image: "/uploads/products/1766256568248_klqmvk.png", thumbImages: ["/uploads/products/1766256568248_klqmvk.png", "/uploads/products/1766305297632_oepikm.png"] },
+          { id: "prod-004", name: "BAG", price: 1799, color: "Black", size: "One Size", description: "Stylish black bag with multiple compartments. Perfect for carrying essentials with style.", position: 4, image: "/uploads/products/1766256649355_hpnrsv.png", thumbImages: ["/uploads/products/1766256649355_hpnrsv.png", "/uploads/products/1766305433978_ro3m77.png"] },
+          { id: "prod-005", name: "Hoodie", price: 1999, color: "Black", size: "All", description: "Cozy black hoodie made from soft fleece. Ideal for layering and staying warm.", position: 5, image: "/uploads/products/1766256703180_kqw3g7.png", thumbImages: ["/uploads/products/1766256703180_kqw3g7.png", "/uploads/products/1766305203633_pi904w.png"] },
+          { id: "prod-006", name: "Pants", price: 1299, color: "All", size: "All", description: "Versatile pants available in multiple colors. Comfortable fit for various occasions.", position: 6, image: "/uploads/products/1766258492979_8sibcs.png", thumbImages: ["/uploads/products/1766258492979_8sibcs.png", "/uploads/products/1766305507705_rtn6gs.png"] }
+        ];
+
+        // Load products from API
+        async function fetchHomeProducts() {
+          const container = document.getElementById('productsContainer');
+          
+          try {
+            console.log('[HOME] Fetching products from API...');
+            const response = await API.products.getAll();
+            console.log('[HOME] API Response:', response);
+            const apiProducts = (response && response.products) ? response.products : [];
+            console.log('[HOME] API Products count:', apiProducts.length);
+
+            // Debug mode: show raw API response in-page when ?debug=1 is present
+            try {
+              const _params = new URLSearchParams(window.location.search);
+              if (_params.get('debug') === '1') {
+                container.innerHTML = `\n                  <div style="padding:18px;background:#fff;border:1px solid #ddd;max-height:72vh;overflow:auto;white-space:pre-wrap;">\n                    <h3 style="margin:0 0 8px 0;font-size:16px;">DEBUG: /api/products response</h3>\n                    <pre style="font-size:12px;">${JSON.stringify(response, null, 2)}</pre>\n                  </div>`;
+                // continue rendering below so debug + UI are visible
+              }
+            } catch (e) {
+              console.warn('[HOME] debug UI failed', e);
+            }
+
+            if (apiProducts && apiProducts.length > 0) {
+              // Filter products with positions 1-6 and sort by position
+              const positionedProducts = [];
+              
+              // Create slots for positions 1-6
+              for (let pos = 1; pos <= 6; pos++) {
+                const productAtPos = apiProducts.find(p => Number(p.position) === pos);
+                console.log(`[HOME] Position ${pos}: ${productAtPos ? productAtPos.name : 'empty'}`);
+                if (productAtPos) {
+                  // Get first thumbnail from thumbImages array or fallback to image
+                  const firstThumb = (productAtPos.thumbImages && productAtPos.thumbImages.length > 0) 
+                    ? productAtPos.thumbImages[0] 
+                    : (productAtPos.image || 'https://via.placeholder.com/400x400?text=Thumb');
+                  
+                  positionedProducts.push({
+                    id: productAtPos.id,
+                    position: productAtPos.position,
+                    name: productAtPos.name || 'Product',
+                    desc: productAtPos.desc || productAtPos.description || `Premium ${productAtPos.name || 'product'} with quality materials.`,
+                    image: productAtPos.image || 'https://via.placeholder.com/800x800?text=Product',
+                    thumbImage: firstThumb,
+                    thumbImages: productAtPos.thumbImages || []
+                  });
+                }
+              }
+              
+              console.log('[HOME] Positioned products:', positionedProducts);
+              products = positionedProducts;
+            } else {
+              console.log('[HOME] No products from API');
+              products = [];
+            }
+            
+            console.log('[HOME] Calling renderHomeProducts with', products.length, 'products');
+            renderHomeProducts();
+          } catch (error) {
+            console.error('[HOME] ERROR Fetching products:', error);
+            console.error('[HOME] Error message:', error.message);
+            console.error('[HOME] Error stack:', error.stack);
+            container.innerHTML = `
+              <div style="text-align:center;padding:60px;color:#666;">
+                <i class="ri-error-warning-line" style="font-size:2rem;color:#e74c3c;"></i>
+                <p style="margin-top:16px;">Unable to load products. Error: ${error.message}</p>
+                <button onclick="fetchHomeProducts()" style="margin-top:16px;padding:12px 24px;background:#000;color:#fff;border:none;border-radius:8px;cursor:pointer;">
+                  Retry
+                </button>
+              </div>
+            `;
+          }
+        }
+
+        function renderHomeProducts() {
+          const container = document.getElementById('productsContainer');
+          console.log('[RENDER] renderHomeProducts called');
+          console.log('[RENDER] products array:', products);
+          console.log('[RENDER] container element:', container);
+          
+          if (!products || products.length === 0) {
+            console.log('[RENDER] No products to render, showing empty message');
+            container.innerHTML = '<p style="text-align:center;padding:60px;color:#666;">No products available.</p>';
+            return;
+          }
+
+          const html = products.map((product, index) => {
+            const isReverse = index % 2 === 1;
+            const delay = (index * 0.06).toFixed(2);
+            
+            return `
+              <div class="section${isReverse ? ' reverse' : ''}" data-index="${index}" style="animation-delay:${delay}s">
+                <div class="media">
+                  <img src="${product.thumbImage || product.image}" alt="${product.name}" 
+                       onerror="this.src='https://via.placeholder.com/800x800?text=${encodeURIComponent(product.name)}'">
+                </div>
+                <div class="text">
+                  <div class="title">${product.name}</div>
+                  <div class="desc">${product.desc}</div>
+                  <div class="controls">
+                    <button class="btn" data-action="show" data-id="${product.id}" data-i="${index}">Show More</button>
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join('');
+
+          console.log('[RENDER] Generated HTML length:', html.length);
+          container.innerHTML = html;
+          console.log('[RENDER] Products rendered to container');
+
+          // Re-apply animation delays
+          document.querySelectorAll('.section').forEach((s, i) => {
+            s.style.animationDelay = (i * 0.08) + 's';
+          });
+
+          // Ensure dynamically inserted sections are visible immediately
+          // (IntersectionObserver in main.js may not observe nodes added after it initializes)
+          document.querySelectorAll('#productsContainer .section').forEach((s) => {
+            s.classList.add('in-view');
+          });
+        }
+
+        // Initialize products on page load
+        fetchHomeProducts();
+
+        // Show More & Buy buttons on grid — document-level delegation (robust)
+        document.addEventListener('click', (e) => {
+          const btn = e.target.closest('.btn');
+          if(!btn) return;
+          // ensure button belongs to the shop grid
+          if(!btn.closest('#shop')) return;
+          const action = btn.dataset.action;
+          const productId = btn.dataset.id;
+          const idx = Number(btn.dataset.i);
+          
+          if(action === 'show') {
+            // Use product ID if available, otherwise use index
+            if (productId && productId !== 'undefined') {
+              window.location.href = `products.html?id=${productId}`;
+            } else {
+              window.location.href = `products.html?id=${idx}`;
+            }
+          } else if(action === 'buy') {
+            quickBuy(idx);
+          }
+        });
+
+        // quick buy (no modal)
+        function quickBuy(i){
+          if(!products || !products[i]){
+            console.error('Product not found for quickBuy:', i);
+            return;
+          }
+          const p = products[i];
+          const msg = encodeURIComponent(`Hi, I'm interested in ${p.name}`);
+          window.open(`https://wa.me/919732726750?text=${msg}`, '_blank');
+        }
+
+        // Update cart count now that API is loaded
+        updateCartCount();
+      </script>
+    </main>
+
+    <!-- Footer-->
+    <footer class="footer" id="contact">
+      <div class="logo">
+        <img src="assets/img/BLACKONN 004_page-0001.png" style="width:150px;height:50px;" alt="BLACKONN Logo">
+
+        <p style="font-size:16px; line-height:1.6; margin-top:15px;">
+        Each creation that bears our name is more than fabric and thread — it is an embodiment of artistry.</p>
+      </div>
+
+      <div>
+        <h3>The Atelier</h3>
+        <ul>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">Category</a></li>
+          <li><a href="contact.html">Contact Info</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Regimen</h3>
+        <ul>
+          <li><a href="return-policy.html">Return Policy</a></li>
+          <li><a href="shipping.html">Shipping & Delivery</a></li>
+          <li><a href="refund-policy.html">Refund Policy</a></li>
+          <li><a href="cancellation-policy.html">Cancellation Policy</a></li>
+          <li><a href="payment-policy.html">Payment Policy</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contact Us</h3>
+        <div class="socials">
+          <a href="https://www.facebook.com/share/1GhKYo1Bc6/" target="_blank" rel="noopener" aria-label="Facebook" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+            <i class="ri-facebook-fill"></i>
+          </a>
+
+          <a href="https://www.instagram.com/blackonnindia?igsh=ZXB6azlkM2MzZW82" target="_blank" rel="noopener" aria-label="Instagram" width="20" height="20" fill="currentColor" viewBox="0 0 24 24" >
+            <i class="ri-instagram-fill"></i>
+          </a>
+
+          <a href="https://wa.me/+919732726750" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <i class="ri-whatsapp-fill"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="bottom">
+      © BLACKONN 2025. All rights reserved · <a href="terms.html">Terms & Conditions</a> · <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+
+    <!-- Terms & Conditions Modal - REMOVED: Now on separate page (terms.html) -->
+
+    <!-- Contact Popup Modal - REMOVED: Now on separate page (contact.html) -->
+
+    <!-- Policy Modals - REMOVED: Now on separate pages -->
+
+    <script>
+      // Modal functionality removed - all modals converted to separate pages
+    </script>
+
+    <a href="#" class="scrollup" id="scroll-up" aria-label="Scroll to top">
+      <i class="ri-arrow-up-line"></i>
+    </a>
+            
+    <script src="assets/js/scrollreveal.min.js"></script>
+
+    <script src="assets/js/swiper-bundle.min.js"></script>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/analytics.js"></script>
+    <script>
+      document.addEventListener('contextmenu', function (e) {
+      e.preventDefault();
+      });
+    </script>
+  </body>
+</html>

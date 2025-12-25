@@ -1,0 +1,219 @@
+[
+  {
+    "id": "traffic-2025-12-20",
+    "date": "2025-12-20",
+    "totalVisits": 52,
+    "uniqueVisitors": [
+      "OjoxTW96aWxsYS81"
+    ],
+    "pageViews": {
+      "/login.html": 26,
+      "/products.html": 1,
+      "/cart.html": 1,
+      "/index.html": 6,
+      "/contact.html": 1,
+      "/terms.html": 1,
+      "/privacy-policy.html": 1,
+      "/return-policy.html": 1,
+      "/shipping.html": 1,
+      "/refund-policy.html": 1,
+      "/cancellation-policy.html": 1,
+      "/payment-policy.html": 1,
+      "/": 7,
+      "/signup.html": 1,
+      "/api": 1,
+      "/profile.html": 1
+    },
+    "hourlyVisits": {
+      "20": 13,
+      "21": 4,
+      "22": 12,
+      "23": 9,
+      "00": 14
+    },
+    "devices": {
+      "desktop": 52,
+      "mobile": 0,
+      "tablet": 0
+    },
+    "browsers": {
+      "Chrome": 52
+    },
+    "referrers": {
+      "Direct": 52
+    }
+  },
+  {
+    "id": "traffic-2025-12-21",
+    "date": "2025-12-21",
+    "totalVisits": 30,
+    "uniqueVisitors": [
+      "OjoxTW96aWxsYS81"
+    ],
+    "pageViews": {
+      "/login.html": 7,
+      "/index.html": 7,
+      "/products.html": 13,
+      "/cart.html": 3
+    },
+    "hourlyVisits": {
+      "12": 2,
+      "13": 28
+    },
+    "devices": {
+      "desktop": 30,
+      "mobile": 0,
+      "tablet": 0
+    },
+    "browsers": {
+      "Chrome": 30
+    },
+    "referrers": {
+      "Direct": 30
+    }
+  },
+  {
+    "id": "traffic-2025-12-22",
+    "date": "2025-12-22",
+    "totalVisits": 143,
+    "uniqueVisitors": [
+      "MTI3LjAuMC4xTW96"
+    ],
+    "pageViews": {
+      "/": 32,
+      "/return-policy.html": 2,
+      "/login.html": 41,
+      "/contact.html": 2,
+      "/api": 1,
+      "/signup.html": 2,
+      "/index.html": 27,
+      "/products.html": 12,
+      "/profile.html": 21,
+      "/cart.html": 3
+    },
+    "hourlyVisits": {
+      "18": 5,
+      "19": 26,
+      "20": 42,
+      "21": 16,
+      "22": 54
+    },
+    "devices": {
+      "desktop": 143,
+      "mobile": 0,
+      "tablet": 0
+    },
+    "browsers": {
+      "Chrome": 143
+    },
+    "referrers": {
+      "Direct": 143
+    }
+  },
+  {
+    "id": "traffic-2025-12-23",
+    "date": "2025-12-23",
+    "totalVisits": 189,
+    "uniqueVisitors": [
+      "MTI3LjAuMC4xTW96"
+    ],
+    "pageViews": {
+      "/": 21,
+      "/login.html": 51,
+      "/profile.html": 49,
+      "/index.html": 23,
+      "/cart.html": 10,
+      "/products.html": 22,
+      "/checkout.html": 13
+    },
+    "hourlyVisits": {
+      "18": 16,
+      "19": 79,
+      "20": 60,
+      "21": 25,
+      "22": 9
+    },
+    "devices": {
+      "desktop": 189,
+      "mobile": 0,
+      "tablet": 0
+    },
+    "browsers": {
+      "Chrome": 189
+    },
+    "referrers": {
+      "Direct": 189
+    }
+  },
+  {
+    "id": "traffic-2025-12-24",
+    "date": "2025-12-24",
+    "totalVisits": 99,
+    "uniqueVisitors": [
+      "MTI3LjAuMC4xTW96"
+    ],
+    "pageViews": {
+      "/": 3,
+      "/login.html": 23,
+      "/profile.html": 21,
+      "/index.html": 20,
+      "/products.html": 7,
+      "/checkout.html": 16,
+      "/cart.html": 5,
+      "/contact.html": 2,
+      "/signup.html": 1,
+      "/return-policy.html": 1
+    },
+    "hourlyVisits": {
+      "17": 6,
+      "18": 38,
+      "19": 4,
+      "20": 10,
+      "21": 41
+    },
+    "devices": {
+      "desktop": 99,
+      "mobile": 0,
+      "tablet": 0
+    },
+    "browsers": {
+      "Chrome": 99
+    },
+    "referrers": {
+      "Direct": 99
+    }
+  },
+  {
+    "id": "traffic-2025-12-25",
+    "date": "2025-12-25",
+    "totalVisits": 49,
+    "uniqueVisitors": [
+      "MTI3LjAuMC4xTW96"
+    ],
+    "pageViews": {
+      "/": 1,
+      "/login.html": 9,
+      "/profile.html": 19,
+      "/index.html": 6,
+      "/products.html": 10,
+      "/cart.html": 1,
+      "/checkout.html": 2,
+      "/contact.html": 1
+    },
+    "hourlyVisits": {
+      "14": 46,
+      "15": 3
+    },
+    "devices": {
+      "desktop": 49,
+      "mobile": 0,
+      "tablet": 0
+    },
+    "browsers": {
+      "Chrome": 49
+    },
+    "referrers": {
+      "Direct": 49
+    }
+  }
+]

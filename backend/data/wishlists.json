@@ -1,0 +1,14 @@
+{
+  "user_efecbc89-a881-4591-a9c9-f74d66c6362d": [],
+  "user_2a284f40-0d25-4bd2-bb9c-c8a2c978a6f8": [
+    {
+      "id": "wish-1766503892851",
+      "productId": "ccd_1766503120893",
+      "name": "Product",
+      "price": 999,
+      "image": "https://via.placeholder.com/200x200?text=Product",
+      "addedAt": "2025-12-23T15:31:32.851Z"
+    }
+  ],
+  "user_6e48c6be-57a4-477f-98e6-eeb2527da9e8": []
+}
